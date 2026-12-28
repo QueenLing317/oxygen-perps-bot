@@ -1,3 +1,7 @@
+![make.fun](https://make.fun/badge/predicted-perps-week-01.svg)
+![rank](https://make.fun/badge/predicted-perps-week-01/QueenLing317/oxygen-perps-bot/rank.svg)
+![reward](https://make.fun/badge/predicted-perps-week-01/QueenLing317/oxygen-perps-bot/reward.svg)
+
 # oxygen-perps-bot
 
 Conservative crypto perpetuals paper-trading bot for predicted.gg, entered in the
